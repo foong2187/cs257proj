@@ -1,0 +1,62 @@
+; Synthesized test 188
+define void @test_188(i32 %a0, i32 %a1, i32 %a2, i32 %a3) {
+entry:
+  %v4 = or i32 %a0, %a0
+  %v5 = add i32 %a0, %a0
+  %s1f6 = sitofp i32 %a0 to float
+  %s2f6 = sitofp i32 %a0 to float
+  %fpres6 = fmul float %s1f6, %s2f6
+  %v6 = fptosi float %fpres6 to i32
+  %v7 = sub i32 %a0, %a0
+  %v8 = or i32 %a0, %a0
+  %v9 = mul i32 %a0, %a0
+  %s1f10 = sitofp i32 %a0 to float
+  %s2f10 = sitofp i32 %a0 to float
+  %fpres10 = fmul float %s1f10, %s2f10
+  %v10 = fptosi float %fpres10 to i32
+  %v11 = and i32 %a0, %a0
+  %v12 = or i32 %a0, %a0
+  %v13 = or i32 %a0, %a0
+  %v14 = and i32 %a0, %a0
+  %s1f15 = sitofp i32 %a0 to float
+  %s2f15 = sitofp i32 %a0 to float
+  %fpres15 = fmul float %s1f15, %s2f15
+  %v15 = fptosi float %fpres15 to i32
+  %v16 = or i32 %a0, %a0
+  %v17 = sub i32 %a0, %a0
+  %is_zero18 = icmp eq i32 %a0, 0
+  %guard18 = select i1 %is_zero18, i32 1, i32 %a0
+  %v18 = udiv i32 %a0, %guard18
+  %shift_amt19 = and i32 %a0, 31
+  %v19 = lshr i32 %a0, %shift_amt19
+  %s1f20 = sitofp i32 %a0 to float
+  %s2f20 = sitofp i32 %a0 to float
+  %fpres20 = fmul float %s1f20, %s2f20
+  %v20 = fptosi float %fpres20 to i32
+  %v21 = add i32 %a0, %a0
+  %is_zero22 = icmp eq i32 %a0, 0
+  %guard22 = select i1 %is_zero22, i32 1, i32 %a0
+  %v22 = sdiv i32 %a0, %guard22
+  %s1f23 = sitofp i32 %a0 to float
+  %s2f23 = sitofp i32 %a0 to float
+  %fpres23 = fadd float %s1f23, %s2f23
+  %v23 = fptosi float %fpres23 to i32
+  %shift_amt24 = and i32 %a0, 31
+  %v24 = lshr i32 %a0, %shift_amt24
+  %s1f25 = sitofp i32 %a0 to float
+  %s2f25 = sitofp i32 %a0 to float
+  %fpres25 = fmul float %s1f25, %s2f25
+  %v25 = fptosi float %fpres25 to i32
+  %v26 = xor i32 %a0, %a0
+  %v27 = add i32 %a0, %a0
+  %v28 = and i32 %a0, %a0
+  %v29 = sub i32 %a0, %a0
+  %v30 = add i32 %a0, %a0
+  %v31 = mul i32 %a0, %a0
+  %is_zero32 = icmp eq i32 %a0, 0
+  %guard32 = select i1 %is_zero32, i32 1, i32 %a0
+  %v32 = udiv i32 %a0, %guard32
+  %shift_amt33 = and i32 %a0, 31
+  %v33 = shl i32 %a0, %shift_amt33
+  ret void
+}

@@ -1,0 +1,61 @@
+; Synthesized test 124
+define void @test_124(i32 %a0, i32 %a1, i32 %a2, i32 %a3) {
+entry:
+  %v4 = and i32 %a0, %a0
+  %v5 = mul i32 %a0, %a0
+  %s1f6 = sitofp i32 %a0 to float
+  %s2f6 = sitofp i32 %a0 to float
+  %fpres6 = fmul float %s1f6, %s2f6
+  %v6 = fptosi float %fpres6 to i32
+  %v7 = sub i32 %a0, %a0
+  %v8 = and i32 %a0, %a0
+  %v9 = add i32 %a0, %a0
+  %s1f10 = sitofp i32 %a0 to float
+  %s2f10 = sitofp i32 %a0 to float
+  %fpres10 = fmul float %s1f10, %s2f10
+  %v10 = fptosi float %fpres10 to i32
+  %v11 = and i32 %a0, %a0
+  %v12 = add i32 %a0, %a0
+  %shift_amt13 = and i32 %a0, 31
+  %v13 = shl i32 %a0, %shift_amt13
+  %v14 = sub i32 %a0, %a0
+  %s1f15 = sitofp i32 %a0 to float
+  %s2f15 = sitofp i32 %a0 to float
+  %fpres15 = fmul float %s1f15, %s2f15
+  %v15 = fptosi float %fpres15 to i32
+  %v16 = or i32 %a0, %a0
+  %is_zero17 = icmp eq i32 %a0, 0
+  %guard17 = select i1 %is_zero17, i32 1, i32 %a0
+  %v17 = udiv i32 %a0, %guard17
+  %v18 = sub i32 %a0, %a0
+  %v19 = xor i32 %a0, %a0
+  %s1f20 = sitofp i32 %a0 to float
+  %s2f20 = sitofp i32 %a0 to float
+  %fpres20 = fmul float %s1f20, %s2f20
+  %v20 = fptosi float %fpres20 to i32
+  %v21 = add i32 %a0, %a0
+  %shift_amt22 = and i32 %a0, 31
+  %v22 = lshr i32 %a0, %shift_amt22
+  %is_zero23 = icmp eq i32 %a0, 0
+  %guard23 = select i1 %is_zero23, i32 1, i32 %a0
+  %v23 = sdiv i32 %a0, %guard23
+  %v24 = or i32 %a0, %a0
+  %s1f25 = sitofp i32 %a0 to float
+  %s2f25 = sitofp i32 %a0 to float
+  %fpres25 = fmul float %s1f25, %s2f25
+  %v25 = fptosi float %fpres25 to i32
+  %v26 = xor i32 %a0, %a0
+  %v27 = or i32 %a0, %a0
+  %v28 = and i32 %a0, %a0
+  %v29 = or i32 %a0, %a0
+  %v30 = mul i32 %a0, %a0
+  %is_zero31 = icmp eq i32 %a0, 0
+  %guard31 = select i1 %is_zero31, i32 1, i32 %a0
+  %v31 = sdiv i32 %a0, %guard31
+  %v32 = sub i32 %a0, %a0
+  %s1f33 = sitofp i32 %a0 to float
+  %s2f33 = sitofp i32 %a0 to float
+  %fpres33 = fadd float %s1f33, %s2f33
+  %v33 = fptosi float %fpres33 to i32
+  ret void
+}

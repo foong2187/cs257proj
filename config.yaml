@@ -1,0 +1,28 @@
+# config for cs257 experiment
+
+suite_sizes: [50, 100, 200]
+# suite_sizes: [50]
+
+synthesis:
+  seq_length: 30
+  min_jaccard: 0.5   # tried 0.3 and 0.7 too, 0.5 works best
+  threshold_step: 0.05
+  min_threshold: 0.1
+  comparison_subset: 20  # only compare against last 20, otherwise solver gets slow
+
+baseline:
+  llvm_stress_size: 200
+
+# change this if you want different random baseline
+random_seed: 42
+
+# leave these empty to auto detect
+llvm_stress_path: ""
+opt_path: ""
+racket_path: ""
+
+output:
+  synthesis_base: "data/synthesis"
+  baseline_base: "data/baseline"
+  results_dir: "data/results"
+  figures_dir: "figures"

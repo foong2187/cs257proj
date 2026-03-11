@@ -1,0 +1,61 @@
+; Synthesized test 6
+define void @test_6(i32 %a0, i32 %a1, i32 %a2, i32 %a3) {
+entry:
+  %v4 = sub i32 %a0, %a0
+  %v5 = or i32 %a0, %a0
+  %s1f6 = sitofp i32 %a0 to float
+  %s2f6 = sitofp i32 %a0 to float
+  %fpres6 = fadd float %s1f6, %s2f6
+  %v6 = fptosi float %fpres6 to i32
+  %is_zero7 = icmp eq i32 %a0, 0
+  %guard7 = select i1 %is_zero7, i32 1, i32 %a0
+  %v7 = udiv i32 %a0, %guard7
+  %v8 = sub i32 %a0, %a0
+  %is_zero9 = icmp eq i32 %a0, 0
+  %guard9 = select i1 %is_zero9, i32 1, i32 %a0
+  %v9 = sdiv i32 %a0, %guard9
+  %s1f10 = sitofp i32 %a0 to float
+  %s2f10 = sitofp i32 %a0 to float
+  %fpres10 = fmul float %s1f10, %s2f10
+  %v10 = fptosi float %fpres10 to i32
+  %v11 = or i32 %a0, %a0
+  %v12 = add i32 %a0, %a0
+  %v13 = mul i32 %a0, %a0
+  %v14 = xor i32 %a0, %a0
+  %s1f15 = sitofp i32 %a0 to float
+  %s2f15 = sitofp i32 %a0 to float
+  %fpres15 = fmul float %s1f15, %s2f15
+  %v15 = fptosi float %fpres15 to i32
+  %v16 = sub i32 %a0, %a0
+  %is_zero17 = icmp eq i32 %a0, 0
+  %guard17 = select i1 %is_zero17, i32 1, i32 %a0
+  %v17 = udiv i32 %a0, %guard17
+  %v18 = xor i32 %a0, %a0
+  %shift_amt19 = and i32 %a0, 31
+  %v19 = shl i32 %a0, %shift_amt19
+  %v20 = sub i32 %a0, %a0
+  %shift_amt21 = and i32 %a0, 31
+  %v21 = shl i32 %a0, %shift_amt21
+  %v22 = or i32 %a0, %a0
+  %v23 = and i32 %a0, %a0
+  %v24 = xor i32 %a0, %a0
+  %v25 = sub i32 %a0, %a0
+  %s1f26 = sitofp i32 %a0 to float
+  %s2f26 = sitofp i32 %a0 to float
+  %fpres26 = fmul float %s1f26, %s2f26
+  %v26 = fptosi float %fpres26 to i32
+  %v27 = xor i32 %a0, %a0
+  %v28 = and i32 %a0, %a0
+  %is_zero29 = icmp eq i32 %a0, 0
+  %guard29 = select i1 %is_zero29, i32 1, i32 %a0
+  %v29 = udiv i32 %a0, %guard29
+  %v30 = xor i32 %a0, %a0
+  %v31 = or i32 %a0, %a0
+  %s1f32 = sitofp i32 %a0 to float
+  %s2f32 = sitofp i32 %a0 to float
+  %fpres32 = fmul float %s1f32, %s2f32
+  %v32 = fptosi float %fpres32 to i32
+  %shift_amt33 = and i32 %a0, 31
+  %v33 = lshr i32 %a0, %shift_amt33
+  ret void
+}

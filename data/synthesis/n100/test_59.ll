@@ -1,0 +1,66 @@
+; Synthesized test 59
+define void @test_59(i32 %a0, i32 %a1, i32 %a2, i32 %a3) {
+entry:
+  %s1f4 = sitofp i32 %a0 to float
+  %s2f4 = sitofp i32 %a0 to float
+  %fpres4 = fmul float %s1f4, %s2f4
+  %v4 = fptosi float %fpres4 to i32
+  %is_zero5 = icmp eq i32 %a0, 0
+  %guard5 = select i1 %is_zero5, i32 1, i32 %a0
+  %v5 = udiv i32 %a0, %guard5
+  %s1f6 = sitofp i32 %a0 to float
+  %s2f6 = sitofp i32 %a0 to float
+  %fpres6 = fmul float %s1f6, %s2f6
+  %v6 = fptosi float %fpres6 to i32
+  %v7 = add i32 %a0, %a0
+  %is_zero8 = icmp eq i32 %a0, 0
+  %guard8 = select i1 %is_zero8, i32 1, i32 %a0
+  %v8 = sdiv i32 %a0, %guard8
+  %s1f9 = sitofp i32 %a0 to float
+  %s2f9 = sitofp i32 %a0 to float
+  %fpres9 = fmul float %s1f9, %s2f9
+  %v9 = fptosi float %fpres9 to i32
+  %s1f10 = sitofp i32 %a0 to float
+  %s2f10 = sitofp i32 %a0 to float
+  %fpres10 = fmul float %s1f10, %s2f10
+  %v10 = fptosi float %fpres10 to i32
+  %v11 = or i32 %a0, %a0
+  %v12 = add i32 %a0, %a0
+  %v13 = or i32 %a0, %a0
+  %s1f14 = sitofp i32 %a0 to float
+  %s2f14 = sitofp i32 %a0 to float
+  %fpres14 = fadd float %s1f14, %s2f14
+  %v14 = fptosi float %fpres14 to i32
+  %v15 = add i32 %a0, %a0
+  %v16 = and i32 %a0, %a0
+  %v17 = and i32 %a0, %a0
+  %is_zero18 = icmp eq i32 %a0, 0
+  %guard18 = select i1 %is_zero18, i32 1, i32 %a0
+  %v18 = udiv i32 %a0, %guard18
+  %v19 = mul i32 %a0, %a0
+  %shift_amt20 = and i32 %a0, 31
+  %v20 = shl i32 %a0, %shift_amt20
+  %s1f21 = sitofp i32 %a0 to float
+  %s2f21 = sitofp i32 %a0 to float
+  %fpres21 = fmul float %s1f21, %s2f21
+  %v21 = fptosi float %fpres21 to i32
+  %v22 = mul i32 %a0, %a0
+  %is_zero23 = icmp eq i32 %a0, 0
+  %guard23 = select i1 %is_zero23, i32 1, i32 %a0
+  %v23 = sdiv i32 %a0, %guard23
+  %v24 = add i32 %a0, %a0
+  %v25 = and i32 %a0, %a0
+  %shift_amt26 = and i32 %a0, 31
+  %v26 = lshr i32 %a0, %shift_amt26
+  %v27 = sub i32 %a0, %a0
+  %v28 = add i32 %a0, %a0
+  %v29 = add i32 %a0, %a0
+  %v30 = xor i32 %a0, %a0
+  %v31 = mul i32 %a0, %a0
+  %v32 = mul i32 %a0, %a0
+  %s1f33 = sitofp i32 %a0 to float
+  %s2f33 = sitofp i32 %a0 to float
+  %fpres33 = fmul float %s1f33, %s2f33
+  %v33 = fptosi float %fpres33 to i32
+  ret void
+}

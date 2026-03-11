@@ -1,0 +1,62 @@
+; Synthesized test 161
+define void @test_161(i32 %a0, i32 %a1, i32 %a2, i32 %a3) {
+entry:
+  %v4 = add i32 %a0, %a0
+  %s1f5 = sitofp i32 %a0 to float
+  %s2f5 = sitofp i32 %a0 to float
+  %fpres5 = fadd float %s1f5, %s2f5
+  %v5 = fptosi float %fpres5 to i32
+  %s1f6 = sitofp i32 %a0 to float
+  %s2f6 = sitofp i32 %a0 to float
+  %fpres6 = fmul float %s1f6, %s2f6
+  %v6 = fptosi float %fpres6 to i32
+  %v7 = sub i32 %a0, %a0
+  %v8 = or i32 %a0, %a0
+  %v9 = or i32 %a0, %a0
+  %s1f10 = sitofp i32 %a0 to float
+  %s2f10 = sitofp i32 %a0 to float
+  %fpres10 = fmul float %s1f10, %s2f10
+  %v10 = fptosi float %fpres10 to i32
+  %s1f11 = sitofp i32 %a0 to float
+  %s2f11 = sitofp i32 %a0 to float
+  %fpres11 = fmul float %s1f11, %s2f11
+  %v11 = fptosi float %fpres11 to i32
+  %v12 = add i32 %a0, %a0
+  %shift_amt13 = and i32 %a0, 31
+  %v13 = lshr i32 %a0, %shift_amt13
+  %is_zero14 = icmp eq i32 %a0, 0
+  %guard14 = select i1 %is_zero14, i32 1, i32 %a0
+  %v14 = udiv i32 %a0, %guard14
+  %s1f15 = sitofp i32 %a0 to float
+  %s2f15 = sitofp i32 %a0 to float
+  %fpres15 = fmul float %s1f15, %s2f15
+  %v15 = fptosi float %fpres15 to i32
+  %s1f16 = sitofp i32 %a0 to float
+  %s2f16 = sitofp i32 %a0 to float
+  %fpres16 = fmul float %s1f16, %s2f16
+  %v16 = fptosi float %fpres16 to i32
+  %v17 = mul i32 %a0, %a0
+  %v18 = mul i32 %a0, %a0
+  %shift_amt19 = and i32 %a0, 31
+  %v19 = shl i32 %a0, %shift_amt19
+  %shift_amt20 = and i32 %a0, 31
+  %v20 = lshr i32 %a0, %shift_amt20
+  %v21 = xor i32 %a0, %a0
+  %is_zero22 = icmp eq i32 %a0, 0
+  %guard22 = select i1 %is_zero22, i32 1, i32 %a0
+  %v22 = sdiv i32 %a0, %guard22
+  %v23 = and i32 %a0, %a0
+  %v24 = xor i32 %a0, %a0
+  %v25 = or i32 %a0, %a0
+  %v26 = add i32 %a0, %a0
+  %is_zero27 = icmp eq i32 %a0, 0
+  %guard27 = select i1 %is_zero27, i32 1, i32 %a0
+  %v27 = sdiv i32 %a0, %guard27
+  %v28 = add i32 %a0, %a0
+  %v29 = mul i32 %a0, %a0
+  %v30 = or i32 %a0, %a0
+  %v31 = sub i32 %a0, %a0
+  %v32 = add i32 %a0, %a0
+  %v33 = sub i32 %a0, %a0
+  ret void
+}

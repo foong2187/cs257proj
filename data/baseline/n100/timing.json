@@ -1,0 +1,7 @@
+{
+  "generation_time_seconds": 1.14,
+  "n": 100,
+  "approach": "baseline",
+  "llvm_stress_size": 200,
+  "seed": 4300
+}

@@ -1,0 +1,66 @@
+; Synthesized test 4
+define void @test_4(i32 %a0, i32 %a1, i32 %a2, i32 %a3) {
+entry:
+  %v4 = add i32 %a0, %a0
+  %s1f5 = sitofp i32 %a0 to float
+  %s2f5 = sitofp i32 %a0 to float
+  %fpres5 = fmul float %s1f5, %s2f5
+  %v5 = fptosi float %fpres5 to i32
+  %is_zero6 = icmp eq i32 %a0, 0
+  %guard6 = select i1 %is_zero6, i32 1, i32 %a0
+  %v6 = sdiv i32 %a0, %guard6
+  %v7 = sub i32 %a0, %a0
+  %v8 = mul i32 %a0, %a0
+  %is_zero9 = icmp eq i32 %a0, 0
+  %guard9 = select i1 %is_zero9, i32 1, i32 %a0
+  %v9 = udiv i32 %a0, %guard9
+  %v10 = sub i32 %a0, %a0
+  %v11 = and i32 %a0, %a0
+  %v12 = or i32 %a0, %a0
+  %v13 = and i32 %a0, %a0
+  %v14 = sub i32 %a0, %a0
+  %s1f15 = sitofp i32 %a0 to float
+  %s2f15 = sitofp i32 %a0 to float
+  %fpres15 = fmul float %s1f15, %s2f15
+  %v15 = fptosi float %fpres15 to i32
+  %v16 = xor i32 %a0, %a0
+  %s1f17 = sitofp i32 %a0 to float
+  %s2f17 = sitofp i32 %a0 to float
+  %fpres17 = fadd float %s1f17, %s2f17
+  %v17 = fptosi float %fpres17 to i32
+  %s1f18 = sitofp i32 %a0 to float
+  %s2f18 = sitofp i32 %a0 to float
+  %fpres18 = fmul float %s1f18, %s2f18
+  %v18 = fptosi float %fpres18 to i32
+  %v19 = add i32 %a0, %a0
+  %v20 = mul i32 %a0, %a0
+  %shift_amt21 = and i32 %a0, 31
+  %v21 = lshr i32 %a0, %shift_amt21
+  %shift_amt22 = and i32 %a0, 31
+  %v22 = shl i32 %a0, %shift_amt22
+  %is_zero23 = icmp eq i32 %a0, 0
+  %guard23 = select i1 %is_zero23, i32 1, i32 %a0
+  %v23 = udiv i32 %a0, %guard23
+  %v24 = and i32 %a0, %a0
+  %is_zero25 = icmp eq i32 %a0, 0
+  %guard25 = select i1 %is_zero25, i32 1, i32 %a0
+  %v25 = udiv i32 %a0, %guard25
+  %v26 = add i32 %a0, %a0
+  %v27 = or i32 %a0, %a0
+  %s1f28 = sitofp i32 %a0 to float
+  %s2f28 = sitofp i32 %a0 to float
+  %fpres28 = fmul float %s1f28, %s2f28
+  %v28 = fptosi float %fpres28 to i32
+  %is_zero29 = icmp eq i32 %a0, 0
+  %guard29 = select i1 %is_zero29, i32 1, i32 %a0
+  %v29 = udiv i32 %a0, %guard29
+  %s1f30 = sitofp i32 %a0 to float
+  %s2f30 = sitofp i32 %a0 to float
+  %fpres30 = fadd float %s1f30, %s2f30
+  %v30 = fptosi float %fpres30 to i32
+  %v31 = and i32 %a0, %a0
+  %v32 = xor i32 %a0, %a0
+  %shift_amt33 = and i32 %a0, 31
+  %v33 = shl i32 %a0, %shift_amt33
+  ret void
+}

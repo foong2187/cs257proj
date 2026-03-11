@@ -1,0 +1,63 @@
+; Synthesized test 40
+define void @test_40(i32 %a0, i32 %a1, i32 %a2, i32 %a3) {
+entry:
+  %v4 = add i32 %a0, %a0
+  %is_zero5 = icmp eq i32 %a0, 0
+  %guard5 = select i1 %is_zero5, i32 1, i32 %a0
+  %v5 = sdiv i32 %a0, %guard5
+  %s1f6 = sitofp i32 %a0 to float
+  %s2f6 = sitofp i32 %a0 to float
+  %fpres6 = fmul float %s1f6, %s2f6
+  %v6 = fptosi float %fpres6 to i32
+  %v7 = sub i32 %a0, %a0
+  %shift_amt8 = and i32 %a0, 31
+  %v8 = shl i32 %a0, %shift_amt8
+  %s1f9 = sitofp i32 %a0 to float
+  %s2f9 = sitofp i32 %a0 to float
+  %fpres9 = fmul float %s1f9, %s2f9
+  %v9 = fptosi float %fpres9 to i32
+  %s1f10 = sitofp i32 %a0 to float
+  %s2f10 = sitofp i32 %a0 to float
+  %fpres10 = fmul float %s1f10, %s2f10
+  %v10 = fptosi float %fpres10 to i32
+  %v11 = and i32 %a0, %a0
+  %v12 = add i32 %a0, %a0
+  %shift_amt13 = and i32 %a0, 31
+  %v13 = lshr i32 %a0, %shift_amt13
+  %v14 = sub i32 %a0, %a0
+  %v15 = sub i32 %a0, %a0
+  %is_zero16 = icmp eq i32 %a0, 0
+  %guard16 = select i1 %is_zero16, i32 1, i32 %a0
+  %v16 = udiv i32 %a0, %guard16
+  %s1f17 = sitofp i32 %a0 to float
+  %s2f17 = sitofp i32 %a0 to float
+  %fpres17 = fadd float %s1f17, %s2f17
+  %v17 = fptosi float %fpres17 to i32
+  %s1f18 = sitofp i32 %a0 to float
+  %s2f18 = sitofp i32 %a0 to float
+  %fpres18 = fmul float %s1f18, %s2f18
+  %v18 = fptosi float %fpres18 to i32
+  %v19 = add i32 %a0, %a0
+  %s1f20 = sitofp i32 %a0 to float
+  %s2f20 = sitofp i32 %a0 to float
+  %fpres20 = fmul float %s1f20, %s2f20
+  %v20 = fptosi float %fpres20 to i32
+  %v21 = or i32 %a0, %a0
+  %v22 = mul i32 %a0, %a0
+  %shift_amt23 = and i32 %a0, 31
+  %v23 = lshr i32 %a0, %shift_amt23
+  %v24 = and i32 %a0, %a0
+  %s1f25 = sitofp i32 %a0 to float
+  %s2f25 = sitofp i32 %a0 to float
+  %fpres25 = fmul float %s1f25, %s2f25
+  %v25 = fptosi float %fpres25 to i32
+  %v26 = xor i32 %a0, %a0
+  %v27 = sub i32 %a0, %a0
+  %v28 = and i32 %a0, %a0
+  %v29 = or i32 %a0, %a0
+  %v30 = add i32 %a0, %a0
+  %v31 = and i32 %a0, %a0
+  %v32 = xor i32 %a0, %a0
+  %v33 = add i32 %a0, %a0
+  ret void
+}

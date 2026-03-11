@@ -1,0 +1,65 @@
+; Synthesized test 156
+define void @test_156(i32 %a0, i32 %a1, i32 %a2, i32 %a3) {
+entry:
+  %v4 = xor i32 %a0, %a0
+  %s1f5 = sitofp i32 %a0 to float
+  %s2f5 = sitofp i32 %a0 to float
+  %fpres5 = fmul float %s1f5, %s2f5
+  %v5 = fptosi float %fpres5 to i32
+  %s1f6 = sitofp i32 %a0 to float
+  %s2f6 = sitofp i32 %a0 to float
+  %fpres6 = fmul float %s1f6, %s2f6
+  %v6 = fptosi float %fpres6 to i32
+  %v7 = and i32 %a0, %a0
+  %v8 = add i32 %a0, %a0
+  %is_zero9 = icmp eq i32 %a0, 0
+  %guard9 = select i1 %is_zero9, i32 1, i32 %a0
+  %v9 = sdiv i32 %a0, %guard9
+  %s1f10 = sitofp i32 %a0 to float
+  %s2f10 = sitofp i32 %a0 to float
+  %fpres10 = fmul float %s1f10, %s2f10
+  %v10 = fptosi float %fpres10 to i32
+  %v11 = sub i32 %a0, %a0
+  %v12 = add i32 %a0, %a0
+  %v13 = sub i32 %a0, %a0
+  %v14 = mul i32 %a0, %a0
+  %s1f15 = sitofp i32 %a0 to float
+  %s2f15 = sitofp i32 %a0 to float
+  %fpres15 = fmul float %s1f15, %s2f15
+  %v15 = fptosi float %fpres15 to i32
+  %v16 = or i32 %a0, %a0
+  %s1f17 = sitofp i32 %a0 to float
+  %s2f17 = sitofp i32 %a0 to float
+  %fpres17 = fadd float %s1f17, %s2f17
+  %v17 = fptosi float %fpres17 to i32
+  %v18 = and i32 %a0, %a0
+  %s1f19 = sitofp i32 %a0 to float
+  %s2f19 = sitofp i32 %a0 to float
+  %fpres19 = fadd float %s1f19, %s2f19
+  %v19 = fptosi float %fpres19 to i32
+  %s1f20 = sitofp i32 %a0 to float
+  %s2f20 = sitofp i32 %a0 to float
+  %fpres20 = fmul float %s1f20, %s2f20
+  %v20 = fptosi float %fpres20 to i32
+  %v21 = add i32 %a0, %a0
+  %is_zero22 = icmp eq i32 %a0, 0
+  %guard22 = select i1 %is_zero22, i32 1, i32 %a0
+  %v22 = udiv i32 %a0, %guard22
+  %shift_amt23 = and i32 %a0, 31
+  %v23 = shl i32 %a0, %shift_amt23
+  %shift_amt24 = and i32 %a0, 31
+  %v24 = lshr i32 %a0, %shift_amt24
+  %s1f25 = sitofp i32 %a0 to float
+  %s2f25 = sitofp i32 %a0 to float
+  %fpres25 = fmul float %s1f25, %s2f25
+  %v25 = fptosi float %fpres25 to i32
+  %v26 = xor i32 %a0, %a0
+  %v27 = xor i32 %a0, %a0
+  %v28 = or i32 %a0, %a0
+  %v29 = add i32 %a0, %a0
+  %v30 = or i32 %a0, %a0
+  %v31 = and i32 %a0, %a0
+  %v32 = xor i32 %a0, %a0
+  %v33 = add i32 %a0, %a0
+  ret void
+}

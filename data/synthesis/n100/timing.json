@@ -1,0 +1,7 @@
+{
+  "generation_time_seconds": 87.77,
+  "n": 100,
+  "approach": "synthesis",
+  "seq_length": 30,
+  "threshold": 0.5
+}

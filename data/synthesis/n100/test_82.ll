@@ -1,0 +1,65 @@
+; Synthesized test 82
+define void @test_82(i32 %a0, i32 %a1, i32 %a2, i32 %a3) {
+entry:
+  %v4 = xor i32 %a0, %a0
+  %v5 = add i32 %a0, %a0
+  %s1f6 = sitofp i32 %a0 to float
+  %s2f6 = sitofp i32 %a0 to float
+  %fpres6 = fmul float %s1f6, %s2f6
+  %v6 = fptosi float %fpres6 to i32
+  %v7 = xor i32 %a0, %a0
+  %v8 = xor i32 %a0, %a0
+  %v9 = or i32 %a0, %a0
+  %s1f10 = sitofp i32 %a0 to float
+  %s2f10 = sitofp i32 %a0 to float
+  %fpres10 = fmul float %s1f10, %s2f10
+  %v10 = fptosi float %fpres10 to i32
+  %v11 = and i32 %a0, %a0
+  %v12 = sub i32 %a0, %a0
+  %v13 = mul i32 %a0, %a0
+  %v14 = sub i32 %a0, %a0
+  %s1f15 = sitofp i32 %a0 to float
+  %s2f15 = sitofp i32 %a0 to float
+  %fpres15 = fmul float %s1f15, %s2f15
+  %v15 = fptosi float %fpres15 to i32
+  %v16 = or i32 %a0, %a0
+  %s1f17 = sitofp i32 %a0 to float
+  %s2f17 = sitofp i32 %a0 to float
+  %fpres17 = fmul float %s1f17, %s2f17
+  %v17 = fptosi float %fpres17 to i32
+  %s1f18 = sitofp i32 %a0 to float
+  %s2f18 = sitofp i32 %a0 to float
+  %fpres18 = fmul float %s1f18, %s2f18
+  %v18 = fptosi float %fpres18 to i32
+  %s1f19 = sitofp i32 %a0 to float
+  %s2f19 = sitofp i32 %a0 to float
+  %fpres19 = fmul float %s1f19, %s2f19
+  %v19 = fptosi float %fpres19 to i32
+  %shift_amt20 = and i32 %a0, 31
+  %v20 = lshr i32 %a0, %shift_amt20
+  %is_zero21 = icmp eq i32 %a0, 0
+  %guard21 = select i1 %is_zero21, i32 1, i32 %a0
+  %v21 = udiv i32 %a0, %guard21
+  %s1f22 = sitofp i32 %a0 to float
+  %s2f22 = sitofp i32 %a0 to float
+  %fpres22 = fadd float %s1f22, %s2f22
+  %v22 = fptosi float %fpres22 to i32
+  %is_zero23 = icmp eq i32 %a0, 0
+  %guard23 = select i1 %is_zero23, i32 1, i32 %a0
+  %v23 = sdiv i32 %a0, %guard23
+  %v24 = mul i32 %a0, %a0
+  %s1f25 = sitofp i32 %a0 to float
+  %s2f25 = sitofp i32 %a0 to float
+  %fpres25 = fmul float %s1f25, %s2f25
+  %v25 = fptosi float %fpres25 to i32
+  %v26 = xor i32 %a0, %a0
+  %v27 = mul i32 %a0, %a0
+  %v28 = mul i32 %a0, %a0
+  %v29 = add i32 %a0, %a0
+  %v30 = or i32 %a0, %a0
+  %v31 = and i32 %a0, %a0
+  %shift_amt32 = and i32 %a0, 31
+  %v32 = shl i32 %a0, %shift_amt32
+  %v33 = mul i32 %a0, %a0
+  ret void
+}

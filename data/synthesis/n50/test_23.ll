@@ -1,0 +1,65 @@
+; Synthesized test 23
+define void @test_23(i32 %a0, i32 %a1, i32 %a2, i32 %a3) {
+entry:
+  %v4 = mul i32 %a0, %a0
+  %shift_amt5 = and i32 %a0, 31
+  %v5 = lshr i32 %a0, %shift_amt5
+  %s1f6 = sitofp i32 %a0 to float
+  %s2f6 = sitofp i32 %a0 to float
+  %fpres6 = fmul float %s1f6, %s2f6
+  %v6 = fptosi float %fpres6 to i32
+  %v7 = or i32 %a0, %a0
+  %is_zero8 = icmp eq i32 %a0, 0
+  %guard8 = select i1 %is_zero8, i32 1, i32 %a0
+  %v8 = udiv i32 %a0, %guard8
+  %v9 = mul i32 %a0, %a0
+  %s1f10 = sitofp i32 %a0 to float
+  %s2f10 = sitofp i32 %a0 to float
+  %fpres10 = fadd float %s1f10, %s2f10
+  %v10 = fptosi float %fpres10 to i32
+  %v11 = xor i32 %a0, %a0
+  %is_zero12 = icmp eq i32 %a0, 0
+  %guard12 = select i1 %is_zero12, i32 1, i32 %a0
+  %v12 = sdiv i32 %a0, %guard12
+  %is_zero13 = icmp eq i32 %a0, 0
+  %guard13 = select i1 %is_zero13, i32 1, i32 %a0
+  %v13 = udiv i32 %a0, %guard13
+  %shift_amt14 = and i32 %a0, 31
+  %v14 = shl i32 %a0, %shift_amt14
+  %s1f15 = sitofp i32 %a0 to float
+  %s2f15 = sitofp i32 %a0 to float
+  %fpres15 = fmul float %s1f15, %s2f15
+  %v15 = fptosi float %fpres15 to i32
+  %v16 = and i32 %a0, %a0
+  %is_zero17 = icmp eq i32 %a0, 0
+  %guard17 = select i1 %is_zero17, i32 1, i32 %a0
+  %v17 = sdiv i32 %a0, %guard17
+  %v18 = sub i32 %a0, %a0
+  %shift_amt19 = and i32 %a0, 31
+  %v19 = lshr i32 %a0, %shift_amt19
+  %v20 = or i32 %a0, %a0
+  %is_zero21 = icmp eq i32 %a0, 0
+  %guard21 = select i1 %is_zero21, i32 1, i32 %a0
+  %v21 = sdiv i32 %a0, %guard21
+  %shift_amt22 = and i32 %a0, 31
+  %v22 = lshr i32 %a0, %shift_amt22
+  %s1f23 = sitofp i32 %a0 to float
+  %s2f23 = sitofp i32 %a0 to float
+  %fpres23 = fadd float %s1f23, %s2f23
+  %v23 = fptosi float %fpres23 to i32
+  %shift_amt24 = and i32 %a0, 31
+  %v24 = lshr i32 %a0, %shift_amt24
+  %v25 = add i32 %a0, %a0
+  %v26 = add i32 %a0, %a0
+  %shift_amt27 = and i32 %a0, 31
+  %v27 = shl i32 %a0, %shift_amt27
+  %v28 = mul i32 %a0, %a0
+  %v29 = mul i32 %a0, %a0
+  %is_zero30 = icmp eq i32 %a0, 0
+  %guard30 = select i1 %is_zero30, i32 1, i32 %a0
+  %v30 = sdiv i32 %a0, %guard30
+  %v31 = add i32 %a0, %a0
+  %v32 = add i32 %a0, %a0
+  %v33 = and i32 %a0, %a0
+  ret void
+}
